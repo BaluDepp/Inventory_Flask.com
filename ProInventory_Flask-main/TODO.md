@@ -1,0 +1,4 @@
+- [x] Update templates/base.html: Change accent color to professional green (#16a34a), adjust navbar and other elements for professional look.
+- [x] Edit templates/index.html: Remove the graph canvas and Chart.js script from the overview section.
+- [x] Update templates/index.html: Move Quick Actions and Tips cards below Recent Movements.
+- [x] Update templates/base.html: Add a dropdown menu in navbar for Products, Locations, Movements, Balance.
